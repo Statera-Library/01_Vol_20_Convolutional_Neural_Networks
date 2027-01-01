@@ -395,7 +395,9 @@ Ultimately, parameter sharing and locality establish the structural foundation o
 
 궁극적으로 매개변수 공유와 국소성은 합성곱 표현 학습(Convolutional Representation Learning)의 구조적 기반(Structural Foundation)을 확립한다. 국소성은 특징 추출을 의미 있는 공간 이웃 영역(Spatial Neighborhood)으로 제한하는 반면, 매개변수 공유는 서로 다른 위치에 걸쳐 일관된 패턴 인식(Pattern Recognition)을 가능하게 한다. 이러한 두 원리가 매개변수 효율성, 수용 영역의 발전(Receptive Field Development), 기울기 누적(Gradient Accumulation), 일반화(Generalization)에 미치는 복합적인 영향은 CNN이 컴퓨터 비전(Computer Vision)과 공간 데이터 처리(Spatial Data Processing)에서 여전히 중요한 아키텍처로 활용되는 이유를 설명한다.
 
-## ![](images/image5.png){width="7.268055555555556in" height="7.268055555555556in"}04.04 CNN Forward Pass [w/Code]
+## 04.04 CNN Forward Pass [w/Code]
+
+![](images/image5.png){width="7.268055555555556in" height="7.268055555555556in"}
 
 The forward pass in a Convolutional Neural Network (CNN) is the computational process through which input data is transformed into an output prediction. During this process, information propagates from the input layer through successive convolutional, activation, normalization, pooling, and prediction layers. Each operation contributes to the construction of increasingly meaningful feature representations without directly updating the trainable parameters of the network.
 

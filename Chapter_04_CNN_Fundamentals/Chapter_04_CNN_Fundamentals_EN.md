@@ -206,7 +206,9 @@ In practical computer vision systems, the suitability of locality and parameter 
 
 Ultimately, parameter sharing and locality establish the structural foundation of convolutional representation learning. Locality restricts feature extraction to meaningful spatial neighborhoods, while parameter sharing enables consistent pattern recognition across different positions. Their combined influence on parameter efficiency, receptive field development, gradient accumulation, and generalization explains why CNNs remain important architectures for computer vision and spatial data processing.
 
-## ![](images/image5.png){width="7.268055555555556in" height="7.268055555555556in"}04.04 CNN Forward Pass [w/Code]
+## 04.04 CNN Forward Pass [w/Code]
+
+![](images/image5.png){width="7.268055555555556in" height="7.268055555555556in"}
 
 The forward pass in a Convolutional Neural Network (CNN) is the computational process through which input data is transformed into an output prediction. During this process, information propagates from the input layer through successive convolutional, activation, normalization, pooling, and prediction layers. Each operation contributes to the construction of increasingly meaningful feature representations without directly updating the trainable parameters of the network.
 

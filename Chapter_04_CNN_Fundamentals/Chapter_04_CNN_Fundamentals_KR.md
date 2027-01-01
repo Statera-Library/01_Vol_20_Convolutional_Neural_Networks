@@ -206,6 +206,10 @@ CNN 블록의 출력을 분석하는 것은 합성곱 아키텍처(Convolutional
 
 궁극적으로 매개변수 공유와 국소성은 합성곱 표현 학습(Convolutional Representation Learning)의 구조적 기반(Structural Foundation)을 확립한다. 국소성은 특징 추출을 의미 있는 공간 이웃 영역(Spatial Neighborhood)으로 제한하는 반면, 매개변수 공유는 서로 다른 위치에 걸쳐 일관된 패턴 인식(Pattern Recognition)을 가능하게 한다. 이러한 두 원리가 매개변수 효율성, 수용 영역의 발전(Receptive Field Development), 기울기 누적(Gradient Accumulation), 일반화(Generalization)에 미치는 복합적인 영향은 CNN이 컴퓨터 비전(Computer Vision)과 공간 데이터 처리(Spatial Data Processing)에서 여전히 중요한 아키텍처로 활용되는 이유를 설명한다.
 
+## 04.04 CNN Forward Pass [w/Code]
+
+![](images/image5.png){width="7.268055555555556in" height="7.268055555555556in"}
+
 합성곱 신경망(Convolutional Neural Network, CNN)의 순전파(Forward Pass)는 입력 데이터(Input Data)를 출력 예측(Output Prediction)으로 변환하는 연산 과정(Computational Process)이다. 이 과정에서 정보는 입력 계층(Input Layer)으로부터 연속적인 합성곱 계층(Convolutional Layer), 활성화 계층(Activation Layer), 정규화 계층(Normalization Layer), 풀링 계층(Pooling Layer), 예측 계층(Prediction Layer)을 통해 전파된다. 각 연산은 신경망의 학습 가능한 매개변수(Trainable Parameter)를 직접 갱신하지 않으면서 점차 의미 있는 특징 표현(Feature Representation)을 구성하는 데 기여한다.
 
 순전파는 신경망 아키텍처(Neural Network Architecture)와 호환되는 텐서 형식(Tensor Format)으로 입력 데이터를 준비하는 과정에서 시작된다. 디지털 이미지(Digital Image)는 일반적으로 공간 차원(Spatial Dimension)과 색상 채널(Color Channel)을 사용하여 표현되며, 여러 이미지는 배치(Batch)로 구성된다. PyTorch와 같은 프레임워크(Framework)에서 이미지 텐서(Image Tensor)는 일반적으로 배치 크기(Batch Size), 채널(Channel), 높이(Height), 너비(Width)를 나타내는 NCHW 형식을 따르는 반면, TensorFlow는 일반적으로 NHWC 형식을 사용한다.
